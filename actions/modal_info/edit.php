@@ -4,7 +4,7 @@ $guid = (int) get_input('guid');
 $container_guid = (int) get_input('container_guid');
 $entity = $guid ? get_entity($guid) : null;
 if (!$entity) {
-	$entity = new ElggObject();
+	$entity = new ElggUndefinedObject();
 	$entity->setSubtype('modal_info');
 	$entity->container_guid = $container_guid;
 }
